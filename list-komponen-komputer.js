@@ -27,8 +27,4 @@ const komponenKomputer = async() => {
   return listKomponenKomputer;
 }
 
-const listkar = await komponenKomputer();
-
-listkar.map((data, index) => {
-  console.log((index + 1) + ". Merek: " + data.brand + " Model: " + data.partName + " Daya: " + data.powerDraw + " Watt Harga: Rp " + data.price);
-});
+export const listkar = await komponenKomputer();
