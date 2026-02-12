@@ -1,6 +1,6 @@
 
-function komponenKomputer() {
-  const listKomponenKomputer = [
+const komponenKomputer = async() => {
+   const listKomponenKomputer = [
     { partName: "Ryzen 7 9800X3D", brand: "AMD", powerDraw: 120, price: 8770000 },
     { partName: "Ryzen 9 9950X", brand: "AMD", powerDraw: 170, price: 12800000 },
     { partName: "Ryzen 7 9700X", brand: "AMD", powerDraw: 65, price: 5815000 },
@@ -27,8 +27,7 @@ function komponenKomputer() {
   return listKomponenKomputer;
 }
 
-
-const listkar = komponenKomputer();
+const listkar = await komponenKomputer();
 
 listkar.map((data, index) => {
   console.log((index + 1) + ". Merek: " + data.brand + " Model: " + data.partName + " Daya: " + data.powerDraw + " Watt Harga: Rp " + data.price);
